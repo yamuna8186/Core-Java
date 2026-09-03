@@ -25,9 +25,6 @@ public class LoanManagement {
     }
 
     void displayLoanSummary(double interest, double totalpayable, double emi) {
-    	System.out.println("----------------------------------------");
-        System.out.println("             LOAN SUMMARY");
-        System.out.println("----------------------------------------");
         System.out.println("Customer Name   : " + customerName);
         System.out.println("Loan Amount     : " + LoanAmount);
         System.out.println("Interest Rate   : " + interestRate + "%");
@@ -35,7 +32,6 @@ public class LoanManagement {
         System.out.println("Interest Amount : " + interest);
         System.out.println("Total payable    : " + totalpayable);
         System.out.println("Monthly EMI     : " + emi);
-        System.out.println("----------------------------------------");
 
     }
 
@@ -87,7 +83,5 @@ public class LoanManagement {
         double emi2 = lm2.calculateMonthlyEMI(totalAmount2, lm2.Loantenure);
 
         lm2.displayLoanSummary(interest2, totalAmount2, emi2);
-
-        sc.close();
     }
 }
